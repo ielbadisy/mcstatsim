@@ -6,7 +6,6 @@
 ^README\.Rmd$
 ^README\.html$
 ^\.github$
-^\.claude$
 ^\.gitignore$
 ^.*\.Rcheck$
 ^.*\.tar\.gz$
@@ -17,3 +16,4 @@
 ^paper\.bib$
 ^doc$
 ^Meta$
+^\.[^/]*$
