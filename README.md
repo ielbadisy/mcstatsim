@@ -1,5 +1,5 @@
 
-# `mcstatsim`
+# `mcstatsim` <img src="man/figures/logo.png" align="right" height="139" alt="mcstatsim hex logo: a bougainvillea branch" />
 
 <!-- badges: start -->
 
